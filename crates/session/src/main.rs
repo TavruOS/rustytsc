@@ -15,6 +15,8 @@ mod keymap;
 mod outputs;
 mod pipe;
 mod prompt;
+#[cfg(test)]
+mod prompt_ipc;
 mod render;
 mod sound;
 mod ui;
